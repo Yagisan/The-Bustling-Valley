@@ -56,7 +56,7 @@ Due to the nature of some of the larger mods included in this mod list, a MAJOR 
 
 ## 0.10.1
 
-**Released:** `DD MMM 2026`
+**Released:** `21 Dec 2026`
 
 ### Info <!-- omit in toc -->
 
