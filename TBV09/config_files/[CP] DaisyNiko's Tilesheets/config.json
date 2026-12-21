@@ -1,6 +1,9 @@
 {
+  "EnableArrows": "true",
   "ManualRecolourSelection": "Off",
   "ManualInterfaceSelection": "Off",
-  "EnableArrows": "true",
-  "StarrySkyInterfaceDarkerFont": "false"
+  "StarrySkyInterfaceDarkerFont": "false",
+  "VibrantPastoralFallColour": "Orange",
+  "WittilyNamedDirtVariant": "Dark",
+  "StarblueValleyBluerGrass": "false"
 }

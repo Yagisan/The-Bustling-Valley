@@ -3,6 +3,7 @@
   "Enable Flexible Recipes": "true",
   "Enable Hyperflexible Recipes": "false",
   "Ingredient Indicator": "B",
+  "Restrict Fish Recipes": "false",
   "Enable Flavored Recipes": "true",
   "Enable Vanilla Recipe Changes": "true",
   "Patch Duplicate Names": "true",

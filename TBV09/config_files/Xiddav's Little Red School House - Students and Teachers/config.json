@@ -1,5 +1,6 @@
 {
   "Five days": "false",
+  "Growing Up": "false",
   "Seat 3 Antisocial": "false",
   "Seat 8 Antisocial": "false",
   "Seat 11 Antisocial": "false",
@@ -13,6 +14,5 @@
   "Seat 6 Antisocial": "false",
   "Seat 4 Antisocial": "false",
   "Seat 12 Antisocial": "false",
-  "LittleNPC BETA": "false",
   "Hide antisocial kids NPCMap": "true"
 }

@@ -201,7 +201,7 @@
   "SandyFestivals": "AfterBus",
   "PennyGlasses": "NoGlasses",
   "Festivals": "True",
-  "FestivalsOnCalendar": "False",
+  "FestivalsOnCalendar": "True",
   "FurnitureRecolourStyle": "Automatic",
   "AerobicsSprites": "True",
   "FlowerDanceSprites": "True",
@@ -221,5 +221,17 @@
   "GrandpaNoseType": "Long",
   "GrandpaFacialHair": "ThickBeard",
   "GrandpaHairColour": "LightGrey",
-  "GrandpaGlasses": "NoGlasses"
+  "GrandpaGlasses": "NoGlasses",
+  "Events": "True",
+  "EnableIndividualEvents": "False",
+  "GenderfluidWizardEvent": "True",
+  "BiracialPennyMaruEvent": "True",
+  "CultureAbigailPierreEvent": "True",
+  "HoHHaleyEvent": "True",
+  "HeritageButchLeahEvent": "True",
+  "TransSamPennyEvent": "True",
+  "EnableIndividualDialogue": "False",
+  "AddonKentCleanShaven": "False",
+  "DiabeticRobin": "False",
+  "AddonMarnieHair": "Brown"
 }
