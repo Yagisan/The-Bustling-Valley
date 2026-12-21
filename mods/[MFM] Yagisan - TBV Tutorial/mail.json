@@ -273,7 +273,7 @@
         "Id": "TBVTutorialMail.StardewProgress",
         "GroupId": "TBVTutorialMail.Gameplay",
         "Title": "TBV Perfection Progress",
-        "Text": "Unsure what you need to do to reach perfection? Press F3 to bring up the perfection tracker.^^ - Yagisan",
+        "Text": "Unsure what you need to do to reach perfection? Press Shift + J to bring up the perfection tracker.^^ - Yagisan",
         "Date": "1 spring Y1",
         "Repeatable": false,
         "AutoOpen": false
