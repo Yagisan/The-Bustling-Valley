@@ -110,6 +110,13 @@ The Camphor, Cinnamon, Melaleuca, and Eucalyptus trees are now "wild trees" (lik
 - Updated [Cornucopia - More Crops](https://www.nexusmods.com/stardewvalley/mods/19508)
 - Updated [Clocks](https://www.nexusmods.com/stardewvalley/mods/47733)
 - Updated [Flexible Cooking](https://www.nexusmods.com/stardewvalley/mods/38862)
+- Updated [Little Red School House - Students and Teachers](https://www.nexusmods.com/stardewvalley/mods/9695)
+- Updated [Extra Animal Configs](https://www.nexusmods.com/stardewvalley/mods/25328)
+- Updated [Integrated Minecarts](https://www.nexusmods.com/stardewvalley/mods/11881)
+- Updated [Trinket Tinker](https://www.nexusmods.com/stardewvalley/mods/29073)
+- Updated [Diverse Stardew Valley - Seasonal Outfits (DSV)](https://www.nexusmods.com/stardewvalley/mods/17059)
+- Updated [Xiddav's Tilesheet](https://www.nexusmods.com/stardewvalley/mods/10881)
+- Updated [DaisyNiko's Tilesheets](https://www.nexusmods.com/stardewvalley/mods/4736)
 
 ### Removals <!-- omit in toc -->
 
